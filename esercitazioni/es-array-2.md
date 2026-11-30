@@ -8,7 +8,8 @@ Ad esempio, dato l'array contenente i valori 12, 42, 6, 4, 32 deve stampare la s
 [12, 42, 6, 4, 32]
 ```
 
-Modificare poi la funzione aggiungendo un terzo parametro in ingresso `etichetta` contenente un array di char,
+Definire poi una funzione C `stampa2()` simile alla funzione `stampa()` definita nell'esercizio precedente, aggiungendo un terzo parametro in ingresso `etichetta` 
+contenente un array di char (un parametro di tipo string in Flowgorithm),
 e modificare la stringa stampata in modo che se il valore di etichetta è "vett" la stringa stampata sia
 
 ```
@@ -24,7 +25,7 @@ un parametro `data` di tipo intero. La funzione deve aggiungere un nuovo element
 
 ## Esercizio 3
 
-Definire una funzion a C `sommaVettori()` che prende in ingresso i seguenti parametri:
+Definire una funzione C `sommaVettori()` che prende in ingresso i seguenti parametri:
 - `vett1` di tipo array di interi
 - `vett2` di tipo array di interi
 - `vettSum` di tipo array di interi
@@ -47,4 +48,19 @@ vettSum = [5, 11, 16, 15]
 
 Definire una funzione `cerca()` che prende in ingresso un vettore di interi `vettore`, un intero `size` contenente la dimensione del vettore e un intero `guess`.
 La funzione deve restituire un intero contenente la posizione del valore `guess` all'interno del vettore, se il valore è presente. Se il valore, viceversa, non è
-presente, la funzione deve restituire il valore `-1`.
+presente, la funzione deve restituire il valore `-1`.
+
+## Esercizio 5
+
+Definire una funzione C `verificaOrdinamento()` che prende in ingresso un parametro `vettore` di tipo array di interi e un parametro `size` di tipo intero 
+(contenente la dimansione del vettore). La funzione deve restituire un valore booleano così calcolato:
+- `true` se gli elementi del vettore sono ordinati in senso crescente
+- `false` se gli elementi del vettore non sono ordinati
+
+## Esercizio 6 
+
+Definire una funzione C `verificaOrdinamento2()` che prende in ingresso un parametro `vettore` di tipo array di interi e un parametro `size` di tipo intero 
+(contenente la dimansione del vettore). La funzione deve restituire un valore intero così calcolato:
+- `1` se gli elementi del vettore sono ordinati in senso crescente
+- `-1` se gli elementi del vettore sono ordinati in senso decrescente
+- `0` se gli elementi del vettore non sono ordinati
