@@ -64,3 +64,21 @@ Definire una funzione C `verificaOrdinamento2()` che prende in ingresso un param
 - `1` se gli elementi del vettore sono ordinati in senso crescente
 - `-1` se gli elementi del vettore sono ordinati in senso decrescente
 - `0` se gli elementi del vettore non sono ordinati
+
+## Esercizio 7
+
+Definire una funzione C `scambiaElementi()` che prende in ingresso un vettore di interi `v`, la sua dimensione `size`, e due indici `i1` e `i2` di tipo intero,
+corrispondenti alla posizione di due elementi del vettore. La funzione restituisce un valore booleano ed effettua lo scambio dell'elemento del vettore in posizione `i1`
+con l'elemento del vettore in posizione `i2`. Ad esempio, dato il vettore
+
+```
+[10, 3, 7, 12, 2, 21]
+```
+
+e dati gli indici `i1 = 1` e `i2 = 3` al termine dell'esecuzione della funzikone il vettore dovrà essere:
+
+```
+[10, 12, 7, 3, 2, 21]
+```
+e restituisce il valore `true`.
+Attenzione: se uno degli indici, oppure tutti e due, sono indici esterni al vettore, allora la funzione non esegue lo scambio e restituisce il valore `false`.
