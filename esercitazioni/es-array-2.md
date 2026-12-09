@@ -19,9 +19,11 @@ La funzione non restituisce alcun valore.
 
 ## Esercizio 2
 
-Definire una funzione C `aggiungiElemento()` che prende in ingrsso un parametro `source` contenente un array di interi, un
-parametro `size` contenente la dimensione dell'array `source`, un array `target` contenente un altro array di interi e, infine,
-un parametro `data` di tipo intero. La funzione deve aggiungere un nuovo elemento all'array `target` con valore `data`. Esempio: si considerino i seguenti dati di input
+Definire una funzione C `aggiungiElemento()` che aggiunge un elemento ad un array.
+Gli array sono strutture dati statiche e non è possibile modificarne direttamente la dimensione.
+La funzione che vogliamo definire prende in ingresso un parametro `source` contenente un array di interi (l'array di partenza a 
+cui aggiungere un elemento), un parametro `size` contenente la dimensione dell'array `source`, un array `target` contenente un altro array di interi e, infine, un parametro `data` di tipo intero (il dato che vogliamo aggiungere). 
+Per eseguire l'inserimento, la funzione deve prima copiare tutti i valori dall'array `source` all'array `target`, e poi aggiungere il nuovo elemento `data` come valore dell'ultima posizione dell'array `target`. Esempio: si considerino i seguenti dati di input
 
 ```
 source = [12, 42, 6, 4, 32]
