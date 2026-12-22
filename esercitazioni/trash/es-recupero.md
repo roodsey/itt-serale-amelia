@@ -14,9 +14,28 @@ Il programma deve modificare l'array `a1` sostituendo al suo interno ogni valore
 
 ```C
 // esempio di dati di input
-a1 = {4, 8, 2, 13, 7, 0, 5}
+a1 = {4, 8, 2, 13, 7, 0, 5, 9, 8}
 a2 = {8, 7, 5}
 
 // dati di output
-a1 = {4, -1, 2, 13, -1, 0, -1}
+a1 = {4, -1, 2, 13, -1, 0, -1, 9, -1}
 ```
+
+## Parte 2: voluzione dell'eleborazione
+
+Aggiungere ai dati di input un terzo vettore `count` di dimensione pari ad M.
+Modificare l'elaborazione in modo che nel vettore `count` venga inserito in posizione `i` il numero di volte che l'elemento `a2[i]` è stato eliminato dal vettore `a1`.
+
+## Esempio di esecuzione
+
+```C
+// esempio di dati di input
+a1 = {4, 8, 2, 13, 7, 0, 5, 9, 8}
+a2 = {8, 11, 7, 5}
+count = {0, 0, 0, 0}
+
+// dati di output
+a1 = {4, -1, 2, 13, -1, 0, -1, 9, -1}
+count = {2, 0, 1, 1}
+```
+
