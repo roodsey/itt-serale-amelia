@@ -6,7 +6,7 @@ Realizzare un algoritmo in Flowgotirhm, ed il corrispondente programma in C, che
 - `a1`: array di interi di dimensione N
 - `a2`: array di interi di dimensione M (attenzione, M può essere diverso da N)
 
-## Descrizione dell'eleborazione
+## Parte 1: Eleborazione principale
 
 Il programma deve modificare l'array `a1` sostituendo al suo interno ogni valore che compare all'interno dell'array `a2`.
 
@@ -21,10 +21,11 @@ a2 = {8, 7, 5}
 a1 = {4, -1, 2, 13, -1, 0, -1, 9, -1}
 ```
 
-## Parte 2: voluzione dell'eleborazione
+## Parte 2: Evoluzione dell'eleborazione
 
 Aggiungere ai dati di input un terzo vettore `count` di dimensione pari ad M.
-Modificare l'elaborazione in modo che nel vettore `count` venga inserito in posizione `i` il numero di volte che l'elemento `a2[i]` è stato eliminato dal vettore `a1`.
+
+Modificare l'elaborazione in modo che nel vettore `count` venga inserito in ogni posizione `h` il numero di volte che l'elemento `a2[h]` è stato eliminato dal vettore `a1`.
 
 ## Esempio di esecuzione
 
